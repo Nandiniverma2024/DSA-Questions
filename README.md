@@ -77,6 +77,7 @@ Used in **quiz/study apps**, like:
 | [0657-robot-return-to-origin](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0657-robot-return-to-origin) |
 | [0678-valid-parenthesis-string](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0678-valid-parenthesis-string) |
 | [0692-top-k-frequent-words](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0692-top-k-frequent-words) |
+| [0721-accounts-merge](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0721-accounts-merge) |
 | [0784-letter-case-permutation](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0784-letter-case-permutation) |
 | [0796-rotate-string](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0856-score-of-parentheses) |
@@ -223,6 +224,7 @@ Used in **quiz/study apps**, like:
 | [0628-maximum-product-of-three-numbers](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0658-find-k-closest-elements](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0692-top-k-frequent-words) |
+| [0721-accounts-merge](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0721-accounts-merge) |
 | [0724-find-pivot-index](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0735-asteroid-collision) |
@@ -368,6 +370,7 @@ Used in **quiz/study apps**, like:
 | [0560-subarray-sum-equals-k](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0692-top-k-frequent-words](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0692-top-k-frequent-words) |
+| [0721-accounts-merge](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0721-accounts-merge) |
 | [0846-hand-of-straights](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0846-hand-of-straights) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0904-fruit-into-baskets](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0904-fruit-into-baskets) |
@@ -653,6 +656,7 @@ Used in **quiz/study apps**, like:
 | [0628-maximum-product-of-three-numbers](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0658-find-k-closest-elements](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0692-top-k-frequent-words) |
+| [0721-accounts-merge](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0721-accounts-merge) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0846-hand-of-straights](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0846-hand-of-straights) |
 | [0973-k-closest-points-to-origin](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0973-k-closest-points-to-origin) |
@@ -977,6 +981,7 @@ Used in **quiz/study apps**, like:
 | [0572-subtree-of-another-tree](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0721-accounts-merge](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0778-swim-in-rising-water) |
@@ -1112,6 +1117,7 @@ Used in **quiz/study apps**, like:
 | [0547-number-of-provinces](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0721-accounts-merge](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0778-swim-in-rising-water) |
@@ -1266,6 +1272,7 @@ Used in **quiz/study apps**, like:
 | [0130-surrounded-regions](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0721-accounts-merge) |
 | [0778-swim-in-rising-water](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1020-number-of-enclaves) |
