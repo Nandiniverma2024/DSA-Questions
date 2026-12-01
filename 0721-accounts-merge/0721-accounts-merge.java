@@ -56,7 +56,7 @@ class Solution {
             }
         }
 
-        // Step2: Prepare merged list
+        // Step2: Merge similar email into one list
         ArrayList<String> merged[]=new ArrayList[n]; //array of ArrayList
         for(int i=0; i<n; i++){
             merged[i]=new ArrayList<>(); //assign AL to each index
