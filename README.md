@@ -231,6 +231,7 @@ Used in **quiz/study apps**, like:
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0778-swim-in-rising-water](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0778-swim-in-rising-water) |
+| [0827-making-a-large-island](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0827-making-a-large-island) |
 | [0846-hand-of-straights](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0846-hand-of-straights) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0860-lemonade-change) |
@@ -555,6 +556,7 @@ Used in **quiz/study apps**, like:
 | [0542-01-matrix](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0778-swim-in-rising-water) |
+| [0827-making-a-large-island](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0827-making-a-large-island) |
 | [0867-transpose-matrix](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0867-transpose-matrix) |
 | [0994-rotting-oranges](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1020-number-of-enclaves) |
@@ -989,6 +991,7 @@ Used in **quiz/study apps**, like:
 | [0785-is-graph-bipartite](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0802-find-eventual-safe-states) |
+| [0827-making-a-large-island](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0827-making-a-large-island) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -1126,6 +1129,7 @@ Used in **quiz/study apps**, like:
 | [0785-is-graph-bipartite](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0802-find-eventual-safe-states) |
+| [0827-making-a-large-island](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0827-making-a-large-island) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0994-rotting-oranges) |
@@ -1277,6 +1281,7 @@ Used in **quiz/study apps**, like:
 | [0721-accounts-merge](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0721-accounts-merge) |
 | [0778-swim-in-rising-water](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0785-is-graph-bipartite) |
+| [0827-making-a-large-island](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0827-making-a-large-island) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1020-number-of-enclaves](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1267-count-servers-that-communicate) |
