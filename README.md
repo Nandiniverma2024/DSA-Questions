@@ -1399,6 +1399,7 @@ Used in **quiz/study apps**, like:
 ## Database
 |  |
 | ------- |
+| [0511-game-play-analysis-i](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0511-game-play-analysis-i) |
 | [0584-find-customer-referee](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1148-article-views-i) |
