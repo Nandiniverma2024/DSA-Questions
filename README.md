@@ -1396,4 +1396,8 @@ Used in **quiz/study apps**, like:
 |  |
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1859-sorting-the-sentence) |
+## Database
+|  |
+| ------- |
+| [0584-find-customer-referee](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->
