@@ -1400,4 +1400,5 @@ Used in **quiz/study apps**, like:
 |  |
 | ------- |
 | [0584-find-customer-referee](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0584-find-customer-referee) |
+| [0595-big-countries](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
