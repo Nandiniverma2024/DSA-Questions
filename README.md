@@ -1405,4 +1405,5 @@ Used in **quiz/study apps**, like:
 | [1068-product-sales-analysis-i](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1068-product-sales-analysis-i) |
 | [1148-article-views-i](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1148-article-views-i) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
+| [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 <!---LeetCode Topics End-->
