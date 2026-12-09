@@ -1413,6 +1413,7 @@ Used in **quiz/study apps**, like:
 | ------- |
 | [0197-rising-temperature](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0197-rising-temperature) |
 | [0511-game-play-analysis-i](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0511-game-play-analysis-i) |
+| [0577-employee-bonus](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0595-big-countries) |
 | [1068-product-sales-analysis-i](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1068-product-sales-analysis-i) |
