@@ -10,6 +10,7 @@ class Solution {
             return false;
         }
 
+        // check only for one half , other will also exist
         return subSetSum(sum/2, n, nums);
     }
     public boolean subSetSum(int sum, int n, int arr[]){
