@@ -1411,6 +1411,7 @@ Used in **quiz/study apps**, like:
 ## Database
 |  |
 | ------- |
+| [0175-combine-two-tables](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0175-combine-two-tables) |
 | [0197-rising-temperature](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0197-rising-temperature) |
 | [0511-game-play-analysis-i](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0511-game-play-analysis-i) |
 | [0577-employee-bonus](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0577-employee-bonus) |
