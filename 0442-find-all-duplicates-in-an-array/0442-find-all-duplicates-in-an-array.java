@@ -1,14 +1,15 @@
 class Solution {
     public List<Integer> findDuplicates(int[] nums) {
-        int i=0;
-        int n=nums.length;
-        Arrays.sort(nums);
         List<Integer> li=new ArrayList<>();
-        for(int j=1; j<n; j++){
-            if(nums[i]==nums[j]){
-                li.add(nums[i]);
+        int n=nums.length;
+        for(int i=0; i<n; i++){
+            int val=Math.abs(nums[i]);
+            int idx=val-1; //since we have val from 1 to n
+            if(nums[idx]<0){
+                li.add(val);
+            }else{
+                nums[idx]=-nums[idx];
             }
-            i=j;
         }
         return li;
     }
