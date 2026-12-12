@@ -1437,6 +1437,7 @@ Used in **quiz/study apps**, like:
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1661-average-time-of-process-per-machine](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1661-average-time-of-process-per-machine) |
+| [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## Knapsack Problem
 |  |
 | ------- |
