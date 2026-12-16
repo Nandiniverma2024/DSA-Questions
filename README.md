@@ -228,6 +228,7 @@ Used in **quiz/study apps**, like:
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0455-assign-cookies) |
+| [0494-target-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0523-continuous-subarray-sum) |
@@ -868,6 +869,7 @@ Used in **quiz/study apps**, like:
 | [0410-split-array-largest-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0435-non-overlapping-intervals) |
+| [0494-target-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -964,6 +966,7 @@ Used in **quiz/study apps**, like:
 | [0131-palindrome-partitioning](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0257-binary-tree-paths) |
+| [0494-target-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0494-target-sum) |
 | [0784-letter-case-permutation](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0784-letter-case-permutation) |
 | [1079-letter-tile-possibilities](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1079-letter-tile-possibilities) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -1445,8 +1448,10 @@ Used in **quiz/study apps**, like:
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
