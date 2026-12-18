@@ -231,6 +231,7 @@ Used in **quiz/study apps**, like:
 | [0494-target-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0503-next-greater-element-ii) |
+| [0518-coin-change-ii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0518-coin-change-ii) |
 | [0523-continuous-subarray-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0523-continuous-subarray-sum) |
 | [0542-01-matrix](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0560-subarray-sum-equals-k) |
@@ -870,6 +871,7 @@ Used in **quiz/study apps**, like:
 | [0416-partition-equal-subset-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -1450,9 +1452,14 @@ Used in **quiz/study apps**, like:
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0518-coin-change-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0494-target-sum) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
