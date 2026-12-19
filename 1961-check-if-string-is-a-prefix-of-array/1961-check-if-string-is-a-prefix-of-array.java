@@ -6,7 +6,11 @@ class Solution {
 
             if(newStr.equals(s)){
                 return true;
-            }        
+            }    
+
+            if(newStr.length()>s.length()){
+                return false;
+            }    
         }
         return false;
     }
