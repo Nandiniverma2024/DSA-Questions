@@ -223,6 +223,7 @@ Used in **quiz/study apps**, like:
 | [0238-product-of-array-except-self](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0239-sliding-window-maximum) |
 | [0287-find-the-duplicate-number](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0287-find-the-duplicate-number) |
+| [0322-coin-change](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0410-split-array-largest-sum) |
@@ -877,6 +878,7 @@ Used in **quiz/study apps**, like:
 | [0085-maximal-rectangle](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0085-maximal-rectangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0131-palindrome-partitioning) |
+| [0322-coin-change](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0416-partition-equal-subset-sum) |
@@ -1167,6 +1169,7 @@ Used in **quiz/study apps**, like:
 | [0207-course-schedule](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0210-course-schedule-ii) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0322-coin-change](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0322-coin-change) |
 | [0513-find-bottom-left-tree-value](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0513-find-bottom-left-tree-value) |
 | [0542-01-matrix](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0547-number-of-provinces) |
@@ -1461,6 +1464,7 @@ Used in **quiz/study apps**, like:
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0518-coin-change-ii) |
@@ -1472,5 +1476,6 @@ Used in **quiz/study apps**, like:
 ## Complete Knapsack
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
