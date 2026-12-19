@@ -100,6 +100,7 @@ Used in **quiz/study apps**, like:
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2255-count-prefixes-of-a-given-string) |
@@ -304,6 +305,7 @@ Used in **quiz/study apps**, like:
 | [2094-finding-3-digit-even-numbers](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2104-sum-of-subarray-ranges](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2104-sum-of-subarray-ranges) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2208-minimum-operations-to-halve-array-sum) |
@@ -855,6 +857,7 @@ Used in **quiz/study apps**, like:
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0572-subtree-of-another-tree) |
 | [0796-rotate-string](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0796-rotate-string) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Bucket Sort
 |  |
 | ------- |
