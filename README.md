@@ -73,6 +73,7 @@ Used in **quiz/study apps**, like:
 | [0412-fizz-buzz](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0451-sort-characters-by-frequency) |
+| [0516-longest-palindromic-subsequence](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0516-longest-palindromic-subsequence) |
 | [0556-next-greater-element-iii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0556-next-greater-element-iii) |
 | [0583-delete-operation-for-two-strings](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0583-delete-operation-for-two-strings) |
 | [0657-robot-return-to-origin](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0657-robot-return-to-origin) |
@@ -886,6 +887,7 @@ Used in **quiz/study apps**, like:
 | [0416-partition-equal-subset-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0494-target-sum) |
+| [0516-longest-palindromic-subsequence](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0542-01-matrix) |
 | [0583-delete-operation-for-two-strings](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0583-delete-operation-for-two-strings) |
