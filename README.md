@@ -74,6 +74,7 @@ Used in **quiz/study apps**, like:
 | [0424-longest-repeating-character-replacement](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0556-next-greater-element-iii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0556-next-greater-element-iii) |
+| [0583-delete-operation-for-two-strings](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0583-delete-operation-for-two-strings) |
 | [0657-robot-return-to-origin](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0657-robot-return-to-origin) |
 | [0678-valid-parenthesis-string](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0678-valid-parenthesis-string) |
 | [0692-top-k-frequent-words](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0692-top-k-frequent-words) |
@@ -887,6 +888,7 @@ Used in **quiz/study apps**, like:
 | [0494-target-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0542-01-matrix) |
+| [0583-delete-operation-for-two-strings](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0583-delete-operation-for-two-strings) |
 | [0678-valid-parenthesis-string](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0877-stone-game](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0877-stone-game) |
@@ -1484,5 +1486,6 @@ Used in **quiz/study apps**, like:
 ## Longest Common Subsequence
 |  |
 | ------- |
+| [0583-delete-operation-for-two-strings](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0583-delete-operation-for-two-strings) |
 | [1143-longest-common-subsequence](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
