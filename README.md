@@ -487,6 +487,7 @@ Used in **quiz/study apps**, like:
 | [0204-count-primes](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0204-count-primes) |
 | [0223-rectangle-area](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0223-rectangle-area) |
 | [0231-power-of-two](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1318,6 +1319,7 @@ Used in **quiz/study apps**, like:
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/2396-strictly-palindromic-number) |
 ## Quickselect
 |  |
