@@ -61,6 +61,7 @@ Used in **quiz/study apps**, like:
 | [0125-valid-palindrome](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0131-palindrome-partitioning) |
+| [0132-palindrome-partitioning-ii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0132-palindrome-partitioning-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0242-valid-anagram) |
@@ -884,6 +885,7 @@ Used in **quiz/study apps**, like:
 | [0085-maximal-rectangle](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0085-maximal-rectangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0131-palindrome-partitioning) |
+| [0132-palindrome-partitioning-ii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0132-palindrome-partitioning-ii) |
 | [0322-coin-change](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0410-split-array-largest-sum) |
