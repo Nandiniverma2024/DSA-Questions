@@ -1,9 +1,6 @@
 class Solution {
     public int tribonacci(int n) {
         int dp[]=new int[n+1];
-        return solve(n, dp);
-    }
-    public int solve(int n, int dp[]){
         if(n==0){
             return 0;
         }
