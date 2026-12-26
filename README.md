@@ -183,6 +183,7 @@ Used in **quiz/study apps**, like:
 | [3360-stone-removal-game](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3842-toggle-light-bulbs) |
 ## Array
 |  |
 | ------- |
@@ -366,6 +367,7 @@ Used in **quiz/study apps**, like:
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3833-count-dominant-indices](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3833-count-dominant-indices) |
+| [3842-toggle-light-bulbs](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3866-first-unique-even-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -453,6 +455,7 @@ Used in **quiz/study apps**, like:
 | [3718-smallest-missing-multiple-of-k](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3731-find-missing-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3842-toggle-light-bulbs](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3866-first-unique-even-element) |
 ## Prefix Sum
 |  |
@@ -734,6 +737,7 @@ Used in **quiz/study apps**, like:
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/3842-toggle-light-bulbs) |
 ## Queue
 |  |
 | ------- |
