@@ -488,6 +488,7 @@ Used in **quiz/study apps**, like:
 | [0050-powx-n](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0050-powx-n) |
 | [0067-add-binary](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0204-count-primes) |
 | [0223-rectangle-area](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0223-rectangle-area) |
 | [0231-power-of-two](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0231-power-of-two) |
@@ -887,6 +888,7 @@ Used in **quiz/study apps**, like:
 | [0022-generate-parentheses](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0085-maximal-rectangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0131-palindrome-partitioning) |
@@ -1508,5 +1510,6 @@ Used in **quiz/study apps**, like:
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/0070-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/Nandiniverma2024/DSA-Questions/tree/master/1137-n-th-tribonacci-number) |
 <!---LeetCode Topics End-->
